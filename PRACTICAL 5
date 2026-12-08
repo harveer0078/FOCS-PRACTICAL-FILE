@@ -1,0 +1,127 @@
+AIM: Write programs to create and manage processes using system calls such as fork(), exec(), and wait(). Study parent–child relationships and process lifecycle behaviour in Linux
+
+Introduction
+A process is a program that is currently being executed by the operating system. Linux allows processes to be created and managed using different system calls.
+Process management helps the operating system execute multiple programs and control their execution.
+
+System Calls and Their Functions
+
+1. fork()
+Definition: The fork() system call is used to create a new process. The newly created process is called the child process, while the original process is called the parent process.
+
+Return Values:
+Return Value	Description
+0	Returned to the child process.
+Positive value	Returned to the parent process (child PID).
+-1	Indicates process creation failure.
+	
+2. exec()
+Definition: The exec() family of functions is used to replace the current process with a new program. It does not create a new process by itself.
+
+Common Functions:
+Function	Description
+execl()	Executes a program using a list of arguments.
+execv()	Executes a program using an argument array.
+execvp()	Searches for the program in the system PATH.
+execle()	Executes a program with a specified environment.
+	
+3. wait()
+Definition: The wait() system call is used by a parent process to wait until one of its child processes finishes execution.
+
+Functions:
+Function	Description
+wait()	Waits for any child process to finish.
+waitpid()	Waits for a specific child process.
+
+
+
+Program 1: fork()
+
+CODE : 
+#include <stdio.h>
+#include <unistd.h>
+
+int main()
+{
+    pid_t pid;
+
+    pid = fork();
+
+    if(pid == 0)
+    {
+        printf("This is Child Process\n");
+        printf("Child PID: %d\n", getpid());
+    }
+    else if(pid > 0)
+    {
+        printf("This is Parent Process\n");
+        printf("Parent PID: %d\n", getpid());
+        printf("Child PID: %d\n", pid);
+    }
+    else
+    {
+        printf("Process creation failed\n");
+    }
+
+    return 0;
+}
+OUTPUT :
+
+ 
+Program 2: exec() System Call
+
+CODE:
+
+#include <stdio.h>
+#include <unistd.h>
+
+int main()
+{
+    printf("Before exec() function\n");
+
+    execlp("ls", "ls", "-l", NULL);
+
+    printf("After exec() function\n");
+
+    return 0;
+}
+ 
+OUTPUT:
+ 
+
+Program 3: wait() System Call
+
+CODE:
+#include <stdio.h>
+#include <unistd.h>
+#include <sys/wait.h>
+
+int main()
+{
+    pid_t pid;
+    int status;
+
+    pid = fork();
+
+    if(pid == 0)
+    {
+        printf("Child Process is Running\n");
+        printf("Child PID: %d\n", getpid());
+    }
+    else if(pid > 0)
+    {
+        wait(&status);
+
+        printf("Child Process Completed\n");
+        printf("Parent Process is Running\n");
+    }
+    else
+    {
+        printf("Fork Failed\n");
+    }
+
+    return 0;
+}
+Conclusion:
+In this practical, we learned how to create, compile, and execute C programs in Ubuntu using the GCC compiler. We implemented process management system calls such as fork(), exec(), and wait(). We also understood the relationship between parent and child processes and studied different stages of the process lifecycle in Linux.
+
