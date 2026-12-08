@@ -1,0 +1,30 @@
+		EXPERIMENT 11:
+AIM: To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+Introduction 
+A Virtual Machine (VM) is a software-based computer that runs on a physical computer. Cloud-based virtual machines are provided over the internet by cloud service providers. They allow users to access computing resources without owning physical hardware.
+2. Requirements
+•	Cloud platform (Amazon AWS EC2)
+•	Linux operating system (Ubuntu)
+•	Internet connection
+•	Terminal or SSH access
+3. Basic Linux Commands
+Command	Purpose
+pwd	Displays current directory
+ls	Lists files and folders
+whoami	Displays current username
+date	Displays date and time
+mkdir test	Creates a directory
+touch file.txt	Creates an empty file
+uname -a	Displays system information
+
+
+	
+
+  
+Result 
+The basic Linux commands were successfully executed to check the working directory, list files, display user information, create directories and files, and view system information.
+Conclusion
+A cloud-based virtual machine was studied and basic Linux commands were executed to understand file management, directory navigation and system information.
+
+
