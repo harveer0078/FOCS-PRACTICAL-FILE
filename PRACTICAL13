@@ -1,0 +1,43 @@
+AIM:
+To analyze computer system performance by monitoring CPU utilization, memory usage,disk activity, and running processes using Linux system monitoring command such As top, htop, vmstat,iostat and free.
+Introduction
+Linux provides various system monitoring commands to check computer performance. These commands help us monitor CPU utilization, memory usage, disk activity and running processes.
+Commands and Their Uses
+Command	Purpose
+top	Monitors running processes and CPU usage
+htop	Displays processes in an interactive format
+vmstat	Shows memory, CPU and system statistics
+iostat	Displays CPU and disk input/output statistics
+free -h	Displays used and available memory
+
+1.Top: 
+
+	
+2.Htop:
+
+
+ 
+
+
+3.vmstat
+
+ 
+
+
+4.iostat
+ 
+
+5.free -h
+ 
+
+Command	Observation
+top	Displays CPU usage and running processes
+htop	Shows interactive process information
+vmstat	Displays memory and CPU statistics
+iostat	Shows disk input/output statistics
+free -h	Displays total, used and available memory
+ Result
+System performance was analyzed using Linux monitoring commands to observe CPU utilization, memory usage, disk activity and running processes.
+ Conclusion
+The practical helped in understanding Linux system monitoring tools and analyzing the performance of a computer system.
+
