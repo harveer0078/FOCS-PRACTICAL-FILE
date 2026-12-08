@@ -1,0 +1,74 @@
+AIM: To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+Commands Used:
+1. Directory Navigation Commands
+(a) pwd – Print Working Directory
+Displays the current working directory.
+Pwd
+
+(b) ls – List Directory Contents
+Displays files and folders in the current directory.
+Ls
+
+(c) cd – Change Directory
+Used to move from one directory to another.
+Cd
+
+2. File Management Commands
+(a) touch – Create a File
+Creates a new empty file.
+Touch file.txt
+
+(b) mkdir – Create a Directory
+Creates a new folder.
+Mkdir source
+
+(c) cp – Copy Files
+Copies a file from one location to another.
+Cp file1.txt file2.txt
+
+(d) mv – Move or Rename Files
+Moves or renames a file.
+Mv file1.txt practical2.txt
+
+(e) rm – Remove Files
+Deletes a file.
+Rmdir folder
+
+3. File Viewing Commands
+(a) cat – Display File Content
+Displays the complete content of a file.
+Cat file.txt
+
+(b) less – View File Content Page by Page
+Less file1.txt
+
+(c) head – Display First 10 Lines
+Head file1.txt
+
+(d) tail – Display Last 10 Lines
+Tail file1.txt
+
+4. Command Help Commands
+(a) man – Manual Pages
+Displays the detailed manual of a command.
+Man ls
+
+(b) whatis – Short Command Description
+Displays a one-line description of a command.
+Whatis ls
+
+(c) whereis – Locate Command Files
+Displays the location of a command's binary, source and manual files.
+Whereis ls
+
+(d) --help – Display Command Options
+Shows available options and usage information.
+Ls --help
+ 
+
+Conclusion
+Successfully learned and executed basic Linux commands for directory navigation, file creation, copying, moving, deleting, viewing file contents, and accessing command help. These commands provide a foundation for working with the Linux command-line interface.
+
+
+
